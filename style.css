@@ -21,12 +21,12 @@
     #eef2ff         /* Rich Blue */
     #ffffff             /* Card Background */
     #f1f5f9      /* Card Hover */
-    --bg-dark: #0a0a1a;            /* Very Dark */
-    --bg-gradient: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+    --bg-dark: #ffffff;            /* Very Dark */
+    --bg-gradient: linear-gradient(135deg, #fff7ed 0%, #f5f3ff 50%, #ffffff 100%);
 
     /* Text Colors */
     #0f172a        /* Pure White */
-    --text-secondary: #a1a1aa;      /* Light Gray */
+    --text-secondary: #4c1d95;      /* Light Gray */
     --text-muted: #94a3b8;          /* Muted Gray */
     --text-accent: #c084fc;         /* Light Purple */
 
