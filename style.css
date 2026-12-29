@@ -1024,7 +1024,10 @@ body::before {
 
 /* Experience Section */
 .exp-wrapper {
-    max-width: 800px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -1036,6 +1039,8 @@ body::before {
     position: relative;
     overflow: hidden;
     transition: var(--transition-medium);
+    display: flex;
+    flex-direction: column;
 }
 
 .exp-card::before {
@@ -1051,7 +1056,7 @@ body::before {
 }
 
 .exp-card:hover {
-    transform: translateX(8px);
+    transform: translateY(-10px);
     border-color: var(--border-accent);
     box-shadow: var(--shadow-medium);
 }
@@ -1064,6 +1069,7 @@ body::before {
     background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-card) 100%);
     border-color: var(--primary-color);
     box-shadow: var(--shadow-glow);
+    grid-column: span 1;
 }
 
 .exp-card.featured::before {
@@ -1096,7 +1102,7 @@ body::before {
 }
 
 .exp-role {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     font-weight: 700;
     color: var(--text-primary);
     display: block;
@@ -1105,7 +1111,7 @@ body::before {
 }
 
 .exp-company {
-    font-size: 1rem;
+    font-size: 0.95rem;
     color: var(--text-accent);
     font-weight: 600;
 }
@@ -1122,10 +1128,11 @@ body::before {
 }
 
 .exp-desc {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     color: var(--text-secondary);
-    line-height: 1.7;
-    margin-bottom: 2rem;
+    line-height: 1.6;
+    margin-bottom: 1.75rem;
+    flex: 1;
 }
 
 .exp-metrics {
@@ -1133,34 +1140,35 @@ body::before {
     border: 1px solid rgba(6, 182, 212, 0.15);
     border-radius: 16px;
     padding: 1.25rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.75rem;
 }
 
 .exp-metrics span {
     color: var(--primary-color);
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     font-weight: 600;
 }
 
 .exp-stack-focus {
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     color: var(--text-muted);
-    margin-bottom: 2rem;
-    line-height: 1.6;
+    margin-bottom: 1.75rem;
+    line-height: 1.5;
 }
 
 .exp-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem;
+    gap: 0.5rem;
+    margin-top: auto;
 }
 
 .exp-tags span {
     background: rgba(139, 92, 246, 0.06);
     color: var(--secondary-color);
-    padding: 0.5rem 1rem;
-    border-radius: 12px;
-    font-size: 0.8rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: 10px;
+    font-size: 0.75rem;
     font-weight: 500;
     border: 1px solid rgba(139, 92, 246, 0.15);
     transition: var(--transition-fast);
@@ -1170,7 +1178,57 @@ body::before {
     background: var(--secondary-color);
     color: var(--text-primary);
     border-color: var(--secondary-color);
-    transform: translateY(-3px);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+    .exp-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.75rem;
+    }
+    
+    .exp-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .exp-role {
+        font-size: 1.15rem;
+    }
+    
+    .exp-desc {
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .exp-wrapper {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        max-width: 100%;
+    }
+    
+    .exp-card {
+        padding: 1.75rem 1.5rem;
+    }
+    
+    .exp-role {
+        font-size: 1.1rem;
+    }
+    
+    .exp-desc {
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .exp-metrics {
+        padding: 1rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .exp-stack-focus {
+        margin-bottom: 1.25rem;
+    }
 }
 
 /* Projects Section */
