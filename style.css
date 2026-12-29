@@ -1382,3 +1382,5 @@ body{perspective:1200px;}
 
 /* Mobile-friendly fixes */
 html,body{overflow-x:hidden;}@media (max-width:768px){.project-card,.skill-card,.achievement-card{transform:none !important;}body{perspective:none;}.hero-content,.about-content{padding:0 1rem;}}
+
+.hero{padding-top:100px;}@media (max-width:768px){.hero{padding-top:90px;}}
