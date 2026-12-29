@@ -1109,32 +1109,6 @@ body::before {
     opacity: 1;
 }
 
-.exp-card.featured {
-    background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-card) 100%);
-    border-color: var(--primary-color);
-    box-shadow: var(--shadow-glow);
-    grid-column: span 1;
-}
-
-.exp-card.featured::before {
-    opacity: 1;
-}
-
-.exp-badge {
-    position: absolute;
-    top: 1.5rem;
-    left: 1.5rem;
-    background: var(--primary-color);
-    color: var(--text-primary);
-    font-size: var(--text-xs);
-    font-weight: var(--fw-bold);
-    padding: 0.25rem 0.75rem;
-    border-radius: 6px;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    box-shadow: var(--shadow-glow);
-}
-
 .exp-header {
     display: flex;
     align-items: center;
@@ -1191,31 +1165,6 @@ body::before {
     margin-bottom: 1.5rem;
     overflow-wrap: break-word;
     flex: 1;
-}
-
-.exp-highlight {
-    background: rgba(6, 182, 212, 0.05);
-    border: 1px solid rgba(6, 182, 212, 0.15);
-    border-radius: 12px;
-    padding: 1rem;
-    margin-bottom: 1.5rem;
-}
-
-.exp-highlight .exp-label {
-    font-size: var(--text-xs);
-    font-weight: var(--fw-bold);
-    color: var(--primary-color);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    display: block;
-    margin-bottom: 0.5rem;
-}
-
-.exp-highlight .exp-value {
-    font-size: var(--text-sm);
-    color: var(--text-secondary);
-    line-height: 1.5;
-    overflow-wrap: break-word;
 }
 
 .exp-tags {
@@ -1296,11 +1245,6 @@ body::before {
     .exp-desc {
         font-size: var(--text-xs);
         margin-bottom: 1rem;
-    }
-
-    .exp-highlight {
-        padding: 0.875rem;
-        margin-bottom: 1.25rem;
     }
 }
 
