@@ -16,16 +16,16 @@
     --warning-color: #f97316;       /* Orange */
 
     /* Background Colors */
-    --bg-primary: #0f0f23;          /* Deep Navy */
-    --bg-secondary: #1a1a2e;        /* Dark Blue-Gray */
-    --bg-tertiary: #16213e;         /* Rich Blue */
-    --bg-card: #1e1e2e;             /* Card Background */
-    --bg-card-hover: #252542;      /* Card Hover */
+    #ffffff          /* Deep Navy */
+    #f8fafc        /* Dark Blue-Gray */
+    #eef2ff         /* Rich Blue */
+    #ffffff             /* Card Background */
+    #f1f5f9      /* Card Hover */
     --bg-dark: #0a0a1a;            /* Very Dark */
     --bg-gradient: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
 
     /* Text Colors */
-    --text-primary: #ffffff;        /* Pure White */
+    #0f172a        /* Pure White */
     --text-secondary: #e2e8f0;      /* Light Gray */
     --text-muted: #94a3b8;          /* Muted Gray */
     --text-accent: #c084fc;         /* Light Purple */
