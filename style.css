@@ -117,7 +117,7 @@ body::before {
 .loader-text {
     font-size: 3rem;
     font-weight: 700;
-    color: white;
+    color: var(--text-primary);
     animation: pulse 2s infinite;
 }
 
@@ -311,7 +311,7 @@ body::before {
 }
 
 .hero-text {
-    color: white;
+    color: var(--text-primary);
 }
 
 .hero-title {
@@ -374,7 +374,7 @@ body::before {
 
 .btn-primary {
     background: var(--accent-color);
-    color: white;
+    color: var(--text-primary);
 }
 
 .btn-primary:hover {
@@ -385,7 +385,7 @@ body::before {
 
 .btn-secondary {
     background: transparent;
-    color: white;
+    color: var(--text-primary);
     border: 2px solid white;
 }
 
@@ -449,7 +449,7 @@ body::before {
 .floating-icons i {
     position: absolute;
     font-size: 2rem;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     animation: float 3s ease-in-out infinite;
 }
 
@@ -536,7 +536,7 @@ body::before {
 
 .section-dark {
     background: var(--bg-secondary);
-    color: white;
+    color: var(--text-primary);
     position: relative;
 }
 
@@ -792,7 +792,7 @@ body::before {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: var(--text-primary);
     font-size: 1.2rem;
     z-index: 2;
 }
@@ -877,7 +877,7 @@ body::before {
     align-items: center;
     justify-content: center;
     font-size: 3rem;
-    color: white;
+    color: var(--text-primary);
 }
 
 .project-content {
@@ -887,11 +887,11 @@ body::before {
 .project-content h3 {
     font-size: 1.3rem;
     margin-bottom: 1rem;
-    color: white;
+    color: var(--text-primary);
 }
 
 .project-content p {
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     line-height: 1.6;
     margin-bottom: 1.5rem;
 }
@@ -918,7 +918,7 @@ body::before {
 }
 
 .project-link {
-    color: white;
+    color: var(--text-primary);
     text-decoration: none;
     display: flex;
     align-items: center;
@@ -963,7 +963,7 @@ body::before {
     justify-content: center;
     margin: 0 auto 1.5rem;
     font-size: 2rem;
-    color: white;
+    color: var(--text-primary);
 }
 
 .achievement-card h3 {
@@ -988,11 +988,11 @@ body::before {
 .contact-info h3 {
     font-size: 2rem;
     margin-bottom: 1rem;
-    color: white;
+    color: var(--text-primary);
 }
 
 .contact-info p {
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     line-height: 1.7;
     margin-bottom: 2rem;
 }
@@ -1006,7 +1006,7 @@ body::before {
     align-items: center;
     gap: 1rem;
     margin-bottom: 1rem;
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--text-secondary);
 }
 
 .contact-item i {
@@ -1015,7 +1015,7 @@ body::before {
 }
 
 .contact-link {
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--text-secondary);
     text-decoration: none;
     transition: var(--transition-medium);
 }
@@ -1038,7 +1038,7 @@ body::before {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: var(--text-primary);
     font-size: 1.2rem;
     text-decoration: none;
     transition: var(--transition-medium);
@@ -1071,7 +1071,7 @@ body::before {
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 10px;
-    color: white;
+    color: var(--text-primary);
     font-size: 1rem;
     transition: var(--transition-medium);
 }
@@ -1107,7 +1107,7 @@ body::before {
 /* Footer */
 .footer {
     background: var(--gradient-primary);
-    color: white;
+    color: var(--text-primary);
     padding: 3rem 0 2rem;
     position: relative;
     overflow: hidden;
@@ -1145,7 +1145,7 @@ body::before {
 }
 
 .footer-links a {
-    color: white;
+    color: var(--text-primary);
     text-decoration: none;
     opacity: 0.8;
     transition: var(--transition-medium);
@@ -1164,7 +1164,7 @@ body::before {
     width: 60px;
     height: 60px;
     background: var(--gradient-primary);
-    color: white;
+    color: var(--text-primary);
     border: none;
     border-radius: 50%;
     cursor: pointer;
