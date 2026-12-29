@@ -10,10 +10,10 @@ const typingText = document.querySelector('.typing-text');
 
 // Typing Animation
 const texts = [
-    'AI & ML Student',
-    'Full-Stack Developer',
+    'CSE (AI & ML) Student',
+    'AI Software Engineer',
+    'MERN Developer',
     'AI Innovator & Tech Entrepreneur',
-    'Founder & CEO of HELIXA',
     'Building intelligent digital ecosystems'
 ];
 
