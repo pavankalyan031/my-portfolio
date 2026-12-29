@@ -1090,6 +1090,30 @@ body::before {
     height: 100%;
 }
 
+.exp-card .exp-badge {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: var(--text-xs);
+    font-weight: var(--fw-bold);
+    padding: 0.35rem 0.9rem;
+    border-radius: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: var(--shadow-medium);
+    z-index: 2;
+}
+
+.exp-card .exp-badge.job-badge {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--text-primary);
+}
+
+.exp-card .exp-badge.intern-badge {
+    background: linear-gradient(135deg, var(--accent-color), var(--warning-color));
+    color: var(--text-primary);
+}
+
 .exp-card::before {
     content: '';
     position: absolute;
