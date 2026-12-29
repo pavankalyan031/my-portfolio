@@ -7,9 +7,9 @@
 
 :root {
     /* Color Palette - Sophisticated Dark Theme */
-    --primary-color: #8b5cf6;        /* Rich Purple */
-    --primary-dark: #7c3aed;        /* Deep Purple */
-    --secondary-color: #06b6d4;     /* Cyan */
+    --primary-color: #f97316;        /* Rich Purple */
+    --primary-dark: #ea580c;        /* Deep Purple */
+    --secondary-color: #7c3aed;     /* Cyan */
     --accent-color: #f59e0b;        /* Warm Amber */
     --success-color: #10b981;       /* Emerald */
     --danger-color: #ef4444;        /* Red */
@@ -26,7 +26,7 @@
 
     /* Text Colors */
     #0f172a        /* Pure White */
-    --text-secondary: #e2e8f0;      /* Light Gray */
+    --text-secondary: #4c1d95;      /* Light Gray */
     --text-muted: #94a3b8;          /* Muted Gray */
     --text-accent: #c084fc;         /* Light Purple */
 
