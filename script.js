@@ -1,5 +1,4 @@
 // DOM Elements
-const loadingScreen = document.getElementById('loading-screen');
 const header = document.getElementById('header');
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
@@ -8,13 +7,6 @@ const backToTopBtn = document.getElementById('backToTop');
 const contactForm = document.getElementById('contactForm');
 const skillBars = document.querySelectorAll('.skill-progress');
 const typingText = document.querySelector('.typing-text');
-
-// Loading Screen
-window.addEventListener('load', () => {
-    setTimeout(() => {
-        loadingScreen.classList.add('hidden');
-    }, 1000);
-});
 
 // Typing Animation
 const texts = [
